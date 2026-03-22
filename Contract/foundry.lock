@@ -1,0 +1,14 @@
+{
+  "lib\\aave-v3-core": {
+    "tag": {
+      "name": "v1.19.4",
+      "rev": "bbbfa175c21892841c43589ecf228dfa067302ae"
+    }
+  },
+  "lib\\forge-std": {
+    "tag": {
+      "name": "v1.14.0",
+      "rev": "78f475b0ca1ad6f270269bcb411cc47c73755781"
+    }
+  }
+}

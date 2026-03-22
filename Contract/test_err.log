@@ -1,0 +1,47 @@
+﻿Compiling 2 files with Solc 0.8.27
+Solc 0.8.27 finished in 709.00ms
+forge : Error: Compiler run f
+ailed:
+At line:1 char:1
++ forge test 2>&1 | Out-File 
+-Encoding utf8 test_err.log
++ ~~~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: (Error:   
+  Compiler run failed::Str   
+ ing) [], RemoteException
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+Error (9429): This looks like
+ an address but has an invali
+d checksum. Correct checksumm
+ed address: "0xAA277CB7914b7e
+5514946Da92cb9De332Ce610EF". 
+If this is not used as an add
+ress, please prepend '00'. Fo
+r more information please see
+ https://docs.soliditylang.or
+g/en/develop/types.html#addre
+ss-literals
+SyntaxError: This looks like 
+an address but has an invalid
+ checksum. Correct checksumme
+d address: "0xAA277CB7914b7e5
+514946Da92cb9De332Ce610EF". I
+f this is not used as an addr
+ess, please prepend '00'. For
+ more information please see 
+https://docs.soliditylang.org
+/en/develop/types.html#addres
+s-literals
+   --> src/Arbitraj.sol:921:2
+8:
+    |
+921 |             poolFactory
+ != 0xAA277CB7914b7e5514946Da
+92cb9De332CE610EF && // Ramse
+s V2
+    |                        
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^

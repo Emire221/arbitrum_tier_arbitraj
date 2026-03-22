@@ -1,0 +1,67 @@
+﻿cargo :     Checking arbitraj
+_botu v25.0.0 (C:\Users\ahmet
+\Desktop\Tier_arbitraj\Bot)
+At line:1 char:1
++ cargo check 2>&1 | Out-File
+ -Encoding utf8 error_utf8.lo
+g
++ ~~~~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: (    Che  
+  cking ar...r_arbitraj\Bo   
+ t):String) [], RemoteExc    
+eption
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+error[E0425]: cannot find val
+ue `BASE_WETH_LOWER` in this 
+scope
+   --> src\pool_discovery.rs:
+805:86
+    |
+ 42 | const ARB_WETH_LOWER: &
+str = "0x82af49447d8a07e3bd95
+bd0d56f35241523fbab1";
+    | -----------------------
+-----------------------------
+---------------------- simila
+rly named constant `ARB_WETH_
+LOWER` defined here
+...
+805 |         let (weth_sym, 
+quote_sym) = if ref_pool.base
+_token_address.to_lowercase()
+ == BASE_WETH_LOWER {
+    |                        
+                             
+                             
+    ^^^^^^^^^^^^^^^ help: a c
+onstant with a similar name e
+xists: `ARB_WETH_LOWER`
+
+warning: unused variable: `pr
+ovider`
+    --> src\state_sync.rs:117
+5:5
+     |
+1175 |     provider: &P,
+     |     ^^^^^^^^ help: if 
+this is intentional, prefix i
+t with an underscore: `_provi
+der`
+     |
+     = note: `#[warn(unused_v
+ariables)]` (part of `#[warn(
+unused)]`) on by default
+
+For more information about th
+is error, try `rustc --explai
+n E0425`.
+warning: `arbitraj_botu` (bin
+ "arbitraj_botu") generated 1
+ warning
+error: could not compile `arb
+itraj_botu` (bin "arbitraj_bo
+tu") due to 1 previous error;
+ 1 warning emitted
